@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — NiNA: Cast Audio to HomePod</title>
+  <meta name="description" content="Privacy Policy for NiNA (app.nina.audiocast), an Android app for streaming local playback audio to HomePod speakers over Wi-Fi.">
+  <link rel="icon" type="image/svg+xml" href="../assets/nina-icon.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="../">
+        <img src="../assets/nina-icon.svg" alt="NiNA icon">
+        <span>NiNA</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../">Overview</a>
+        <a href="./" class="active">Privacy Policy</a>
+        <a href="../#support">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge">Privacy Policy</div>
+      <h1>NiNA Privacy Policy</h1>
+      <p class="meta">
+        App: <strong>NiNA: Cast Audio to HomePod</strong> (<code>app.nina.audiocast</code>)<br>
+        Developer: <strong>Valentino Milanov</strong> · Effective Date: <strong>December 26, 2026</strong>
+      </p>
+    </section>
+
+    <div class="summary-box">
+      <p><strong>Privacy at a glance</strong></p>
+      <ul>
+        <li><strong>No user accounts, no ads, and no third-party analytics or tracking SDKs.</strong></li>
+        <li><strong>Audio stays on your local Wi-Fi network.</strong> NiNA never uploads, records, or stores your audio or screen on any external server.</li>
+        <li><strong>Payments are handled solely by Google Play.</strong> NiNA never receives or stores your payment card details.</li>
+      </ul>
+    </div>
+
+    <section class="card">
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>NiNA: Cast Audio to HomePod</strong> (package name <code>app.nina.audiocast</code>, referred to as “NiNA”) handles information when you use the app on Android. NiNA is designed to work locally on your device and home Wi-Fi network without operating developer-hosted backend servers.
+      </p>
+
+      <h2>2. Audio Capture &amp; Local Wi-Fi Streaming</h2>
+      <p>
+        To stream music, podcasts, and other eligible playback audio to Apple HomePod speakers, Android requires screen-sharing consent (<code>MediaProjection</code>), a media-projection foreground service (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>), and audio capture permission (<code>RECORD_AUDIO</code>).
+      </p>
+      <ul>
+        <li>NiNA uses these permissions <strong>solely to capture eligible internal playback audio</strong> and stream it directly over your local Wi-Fi network to the speakers you choose.</li>
+        <li>NiNA <strong>does not capture or record your screen video</strong>.</li>
+        <li>NiNA <strong>does not capture microphone audio or voice calls</strong>.</li>
+        <li>Captured audio is processed strictly in memory and is <strong>never saved to storage or transmitted over the internet</strong>.</li>
+      </ul>
+
+      <h2>3. Optional Enhanced Player (Notification Access)</h2>
+      <p>
+        NiNA offers an optional <strong>Enhanced player</strong> feature (off by default) that displays the currently playing track title, artist, album artwork, progress bar, and media controls inside NiNA.
+      </p>
+      <ul>
+        <li>Core audio streaming and basic media controls work without granting Notification Access.</li>
+        <li>If you choose to enable Notification Access, NiNA uses Android’s <code>MediaSessionManager</code> strictly <strong>in memory on your device</strong> to read active media playback metadata and send playback controls (play, pause, next, previous).</li>
+        <li>NiNA declares notification listener filters to ignore personal and system notifications (ongoing, conversations, alerting, and silent notifications) and <strong>never reads, logs, stores, or transmits messages, emails, or other non-media notifications</strong>.</li>
+        <li>You can disable Enhanced player or revoke Notification Access at any time in NiNA Settings or Android System Settings.</li>
+      </ul>
+
+      <h2>4. Purchases &amp; Google Play Billing</h2>
+      <p>
+        NiNA includes a 3-day free trial and an optional one-time in-app purchase (<strong>NiNA Lifetime</strong>, product ID <code>nina_lifetime</code>) processed exclusively through <strong>Google Play Billing</strong>.
+      </p>
+      <ul>
+        <li>All payment processing, billing information, tax handling, and receipts are managed by Google LLC under the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+        <li>NiNA never sees, collects, or stores your credit card number, bank details, or billing address.</li>
+        <li>NiNA communicates with Google Play Billing on your device solely to display localized pricing, complete checkout when you request it, verify purchase status, and restore your lifetime unlock across your Android devices.</li>
+      </ul>
+
+      <h2>5. On-Device Storage &amp; Targeted Android Auto Backup</h2>
+      <p>
+        NiNA stores basic app settings locally on your device—such as your last selected speakers, Enhanced player preference, and theme/diagnostics toggles—so the app remembers your setup.
+      </p>
+      <ul>
+        <li><strong>Targeted Android Auto Backup:</strong> To preserve your 3-day free trial status across app reinstalls without creating user accounts or running a tracking server, NiNA enables Android’s standard Auto Backup <strong>only</strong> for its small local trial-state preference file (<code>datastore/nina_access.preferences_pb</code>).</li>
+        <li>Speaker/room names, general preferences, and optional diagnostic logs are <strong>explicitly excluded</strong> from Android Auto Backup.</li>
+        <li><strong>Optional diagnostic logs:</strong> If you manually turn on diagnostics in Settings to troubleshoot playback, logs remain strictly on your device and are never uploaded automatically. They are only shared if you explicitly copy and email them yourself.</li>
+      </ul>
+
+      <h2>6. Data Sharing &amp; Third Parties</h2>
+      <p>
+        NiNA does <strong>not</strong> sell, rent, trade, or share personal data with third-party advertisers, analytics providers, or data brokers. The only external platform services used are:
+      </p>
+      <ul>
+        <li><strong>Google Play Billing</strong> (Google LLC) — to process and verify in-app purchases.</li>
+        <li><strong>Android Backup Service</strong> (Google LLC, when enabled in your Android device settings) — to back up the targeted trial-state preference file described above.</li>
+      </ul>
+
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <p>
+        Because NiNA does not operate user accounts or developer-hosted databases, we do not store personal data on remote servers.
+      </p>
+      <ul>
+        <li><strong>Local app data:</strong> You can delete all locally stored preferences and logs at any time by clearing NiNA’s app storage in Android Settings or uninstalling the app.</li>
+        <li><strong>Android Auto Backup data:</strong> You can disable or delete app backup data through your Android device’s Google Backup settings (<strong>Settings → Google → Backup</strong>).</li>
+        <li><strong>Google Play purchase records:</strong> Managed directly through your Google Play account order history.</li>
+      </ul>
+
+      <h2>8. Children’s Privacy</h2>
+      <p>
+        NiNA is a general-audience audio utility and is not directed to children under 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>9. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time if NiNA’s features or legal requirements change. Updates will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>10. Contact Us</h2>
+      <p>
+        If you have any questions or requests regarding this Privacy Policy or NiNA’s privacy practices, please contact:
+      </p>
+      <p>
+        <strong>Valentino Milanov</strong><br>
+        Email: <a href="mailto:valentino.milanov@gmail.com">valentino.milanov@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p><strong>NiNA</strong> (<code>app.nina.audiocast</code>) · <a href="../">Back to Overview</a></p>
+      <p>NiNA is an independent application and is not affiliated with or endorsed by Apple Inc.</p>
+    </footer>
+  </div>
+</body>
+</html>

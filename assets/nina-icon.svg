@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 158" width="134" height="158">
+  <defs>
+    <linearGradient id="ninaGrad" x1="20" y1="4" x2="82" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#70EFB6"/>
+      <stop offset="50%" stop-color="#57D6EB"/>
+      <stop offset="100%" stop-color="#9A96F6"/>
+    </linearGradient>
+  </defs>
+  <path fill="none" stroke="#70EFB6" stroke-width="4" d="M22 14C5 25 2 49 2 81C2 114 6 139 19 147C33 157 101 157 115 147C128 139 132 114 132 81C132 49 129 25 112 14 M22 14A45 11 0 1 0 112 14A45 11 0 1 0 22 14Z"/>
+  <g transform="translate(17, 49)">
+    <path fill="url(#ninaGrad)" d="M17 57V15C17 0 36 -4 44 8L66 42Q67 43 67 41V13A8 8 0 0 1 83 13V52C83 68 64 72 56 59L34 25Q33 24 33 26V57A8 8 0 0 1 17 57Z M0 25A4.6 4.6 0 0 1 9.2 25V47A4.6 4.6 0 0 1 0 47Z M90.8 25A4.6 4.6 0 0 1 100 25V47A4.6 4.6 0 0 1 90.8 47Z"/>
+  </g>
+</svg>
